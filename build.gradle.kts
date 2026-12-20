@@ -6,10 +6,16 @@ plugins {
 repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
+
+    maven {
+        name = "alessiodp-repo"
+        url = uri("https://repo.alessiodp.com/releases/")
+    }
 }
 
 dependencies {
     compileOnly(libs.paper.api)
+    compileOnly("com.alessiodp.parties:parties-api:3.2.18")
 }
 
 java {
